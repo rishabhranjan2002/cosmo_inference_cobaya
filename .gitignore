@@ -1,0 +1,14 @@
+# Python environment (rebuild with ./setup_env.sh)
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Likelihood data and codes (re-download with ./setup_env.sh)
+cobaya_packages/
+
+# Cobaya lock files of running chains
+*.locked
+
+# SLURM logs
+slurm-*.out
+slurm-*.err

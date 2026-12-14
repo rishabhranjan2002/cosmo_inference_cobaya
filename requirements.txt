@@ -1,0 +1,11 @@
+# Minimal packages to run cobaya MCMCs and analyse the chains with getdist
+# (numpy, scipy, pandas and matplotlib are pulled in as dependencies;
+# jinja2 is needed by pandas to write LaTeX tables)
+cobaya==3.6.2
+camb==2.0.5
+getdist==1.7.7
+ipykernel==7.4.0
+jinja2==3.1.6
+
+# Optional, needs a system MPI (e.g. OpenMPI) to run several chains per run:
+# mpi4py==4.1.2

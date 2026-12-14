@@ -1,0 +1,84 @@
+theory:
+  camb:
+    extra_args:
+      dark_energy_model: ppf
+      num_massive_neutrinos: 1
+      nnu: 3.044
+      theta_H0_range:
+      - 20
+      - 100
+likelihood:
+  bao.desi_dr2: null
+params:
+  ombh2:
+    prior:
+      dist: norm
+      loc: 0.0222
+      scale: 0.0005
+    ref:
+      dist: norm
+      loc: 0.0222
+      scale: 0.0005
+    proposal: 0.0004
+    latex: \Omega_\mathrm{b} h^2
+  omch2:
+    prior:
+      min: 0.001
+      max: 0.99
+    ref:
+      dist: norm
+      loc: 0.12
+      scale: 0.003
+    proposal: 0.002
+    latex: \Omega_\mathrm{c} h^2
+  theta_MC_100:
+    prior:
+      min: 0.5
+      max: 10
+    ref:
+      dist: norm
+      loc: 1.04109
+      scale: 0.0004
+    proposal: 0.0002
+    latex: 100\theta_\mathrm{MC}
+    drop: true
+    renames: theta
+  cosmomc_theta:
+    value: 'lambda theta_MC_100: 1.e-2*theta_MC_100'
+    derived: false
+  w:
+    prior:
+      min: -3
+      max: 1
+    ref:
+      dist: norm
+      loc: -0.99
+      scale: 0.02
+    proposal: 0.02
+    latex: w_{0,\mathrm{DE}}
+  wa:
+    prior:
+      min: -3
+      max: 2
+    ref:
+      dist: norm
+      loc: 0
+      scale: 0.05
+    proposal: 0.05
+    latex: w_{a,\mathrm{DE}}
+  mnu: 0.06
+  H0:
+    latex: H_0
+    min: 20
+    max: 100
+  omegam:
+    latex: \Omega_\mathrm{m}
+  rdrag:
+    latex: r_\mathrm{d}
+sampler:
+  mcmc:
+    proposal_scale: 1.9
+    covmat: auto
+    Rminus1_stop: 0.003
+output: DESI_DR2_w0wa_chain3
+packages_path: /vol/calvin/data/rranjan/internship_stuff/cosmo_inference_cobaya/cobaya_packages

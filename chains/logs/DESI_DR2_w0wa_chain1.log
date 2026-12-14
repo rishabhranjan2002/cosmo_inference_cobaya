@@ -1,0 +1,850 @@
+[0 : output] Output to be read-from/written-into folder '/vol/calvin/data/rranjan/internship_stuff/cosmo_inference_cobaya/chains', with prefix 'DESI_DR2_w0wa_chain1'
+[0 : output] Found existing info files with the requested output prefix: '/vol/calvin/data/rranjan/internship_stuff/cosmo_inference_cobaya/chains/DESI_DR2_w0wa_chain1'
+[0 : output] Let's try to resume/load.
+[0 : output] Found an old sample. Resuming.
+[0 : camb] `camb` module loaded successfully from /vol/calvin/data/rranjan/internship_stuff/cosmo_inference_cobaya/.venv/lib/python3.14/site-packages/camb
+[0 : bao.desi_dr2] Initialized.
+[1 : bao.desi_dr2] Initialized.
+[0 : mcmc] Resuming from previous sample!
+[0 : samplecollection] Loaded 6882 sample points from '/vol/calvin/data/rranjan/internship_stuff/cosmo_inference_cobaya/chains/DESI_DR2_w0wa_chain1.1.txt'
+[1 : samplecollection] Loaded 6600 sample points from '/vol/calvin/data/rranjan/internship_stuff/cosmo_inference_cobaya/chains/DESI_DR2_w0wa_chain1.2.txt'
+[1 : mcmc] Initial point: ombh2:0.02193975, omch2:0.1193939, theta_MC_100:1.044738, w:-0.8673688, wa:-0.2056056
+[0 : mcmc] Initial point: ombh2:0.02232519, omch2:0.1274052, theta_MC_100:1.046328, w:-0.3175236, wa:-2.369854
+[0 : mcmc] *WARNING* Parameter blocking manually/previously fixed: speeds will not be measured.
+[0 : mcmc] Covariance matrix from previous sample.
+[0 : mcmc] Sampling!
+[1 : mcmc] Progress @ 2026-12-15 00:03:34 : 1 steps taken, and 6600 accepted.
+[0 : mcmc] Progress @ 2026-12-15 00:03:34 : 1 steps taken, and 6882 accepted.
+[0 : mcmc] Learn + convergence test @ 7000 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[1 : mcmc] Learn + convergence test @ 6800 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.310 = avg([0.3159, 0.3046])
+[0 : mcmc]  - Convergence of means: R-1 = 0.005391 after 13889 accepted steps = sum([7089, 6800])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[0 : mcmc] Learn + convergence test @ 7200 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[1 : mcmc] Learn + convergence test @ 7000 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.312 = avg([0.3182, 0.3053])
+[0 : mcmc]  - Convergence of means: R-1 = 0.006680 after 14283 accepted steps = sum([7283, 7000])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[0 : mcmc] Learn + convergence test @ 7400 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[1 : mcmc] Learn + convergence test @ 7200 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.313 = avg([0.3204, 0.3050])
+[0 : mcmc]  - Convergence of means: R-1 = 0.006446 after 14703 accepted steps = sum([7503, 7200])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[1 : mcmc] Progress @ 2026-12-15 00:04:34 : 1925 steps taken, and 7223 accepted.
+[0 : mcmc] Progress @ 2026-12-15 00:04:34 : 1869 steps taken, and 7521 accepted.
+[0 : mcmc] Learn + convergence test @ 7600 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[1 : mcmc] Learn + convergence test @ 7400 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.312 = avg([0.3177, 0.3064])
+[0 : mcmc]  - Convergence of means: R-1 = 0.004668 after 15075 accepted steps = sum([7675, 7400])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[0 : mcmc] Learn + convergence test @ 7800 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[1 : mcmc] Learn + convergence test @ 7600 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.312 = avg([0.3176, 0.3069])
+[0 : mcmc]  - Convergence of means: R-1 = 0.008075 after 15479 accepted steps = sum([7879, 7600])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[0 : mcmc] Learn + convergence test @ 8000 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[1 : mcmc] Learn + convergence test @ 7800 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.312 = avg([0.3176, 0.3064])
+[0 : mcmc]  - Convergence of means: R-1 = 0.008573 after 15870 accepted steps = sum([8070, 7800])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[1 : mcmc] Progress @ 2026-12-15 00:05:34 : 3903 steps taken, and 7835 accepted.
+[0 : mcmc] Progress @ 2026-12-15 00:05:34 : 3874 steps taken, and 8123 accepted.
+[0 : mcmc] Learn + convergence test @ 8200 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[1 : mcmc] Learn + convergence test @ 8000 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.313 = avg([0.3197, 0.3065])
+[0 : mcmc]  - Convergence of means: R-1 = 0.011427 after 16293 accepted steps = sum([8293, 8000])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[0 : mcmc] Learn + convergence test @ 8400 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[1 : mcmc] Learn + convergence test @ 8200 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.315 = avg([0.3202, 0.3093])
+[0 : mcmc]  - Convergence of means: R-1 = 0.014734 after 16697 accepted steps = sum([8497, 8200])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[0 : mcmc] Learn + convergence test @ 8600 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[1 : mcmc] Learn + convergence test @ 8400 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.316 = avg([0.3199, 0.3126])
+[0 : mcmc]  - Convergence of means: R-1 = 0.014763 after 17085 accepted steps = sum([8685, 8400])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[0 : mcmc] Progress @ 2026-12-15 00:06:34 : 5847 steps taken, and 8734 accepted.
+[1 : mcmc] Progress @ 2026-12-15 00:06:34 : 5762 steps taken, and 8454 accepted.
+[0 : mcmc] Learn + convergence test @ 8800 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[1 : mcmc] Learn + convergence test @ 8600 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.317 = avg([0.3202, 0.3144])
+[0 : mcmc]  - Convergence of means: R-1 = 0.014933 after 17493 accepted steps = sum([8893, 8600])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[0 : mcmc] Learn + convergence test @ 9000 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[1 : mcmc] Learn + convergence test @ 8800 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.318 = avg([0.3216, 0.3135])
+[0 : mcmc]  - Convergence of means: R-1 = 0.008885 after 17917 accepted steps = sum([9117, 8800])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[0 : mcmc] Learn + convergence test @ 9200 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[1 : mcmc] Learn + convergence test @ 9000 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.319 = avg([0.3230, 0.3152])
+[0 : mcmc]  - Convergence of means: R-1 = 0.009627 after 18322 accepted steps = sum([9322, 9000])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[0 : mcmc] Progress @ 2026-12-15 00:07:34 : 7759 steps taken, and 9399 accepted.
+[1 : mcmc] Progress @ 2026-12-15 00:07:34 : 7682 steps taken, and 9094 accepted.
+[0 : mcmc] Learn + convergence test @ 9400 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[1 : mcmc] Learn + convergence test @ 9200 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.320 = avg([0.3230, 0.3171])
+[0 : mcmc]  - Convergence of means: R-1 = 0.008196 after 18705 accepted steps = sum([9505, 9200])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[0 : mcmc] Learn + convergence test @ 9600 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[1 : mcmc] Learn + convergence test @ 9400 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.321 = avg([0.3240, 0.3173])
+[0 : mcmc]  - Convergence of means: R-1 = 0.007691 after 19111 accepted steps = sum([9711, 9400])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[0 : mcmc] Learn + convergence test @ 9800 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[1 : mcmc] Learn + convergence test @ 9600 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.322 = avg([0.3248, 0.3185])
+[0 : mcmc]  - Convergence of means: R-1 = 0.010628 after 19521 accepted steps = sum([9921, 9600])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[0 : mcmc] Learn + convergence test @ 10000 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] Progress @ 2026-12-15 00:08:34 : 9657 steps taken, and 10043 accepted.
+[1 : mcmc] Progress @ 2026-12-15 00:08:34 : 9622 steps taken, and 9731 accepted.
+[1 : mcmc] Learn + convergence test @ 9800 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.320 = avg([0.3234, 0.3174])
+[0 : mcmc]  - Convergence of means: R-1 = 0.007736 after 19913 accepted steps = sum([10113, 9800])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[0 : mcmc] Learn + convergence test @ 10200 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[1 : mcmc] Learn + convergence test @ 10000 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.321 = avg([0.3234, 0.3190])
+[0 : mcmc]  - Convergence of means: R-1 = 0.009101 after 20313 accepted steps = sum([10313, 10000])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[0 : mcmc] Learn + convergence test @ 10400 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[1 : mcmc] Learn + convergence test @ 10200 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.319 = avg([0.3228, 0.3146])
+[0 : mcmc]  - Convergence of means: R-1 = 0.022886 after 20767 accepted steps = sum([10567, 10200])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[0 : mcmc] Learn + convergence test @ 10600 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] Progress @ 2026-12-15 00:09:34 : 11638 steps taken, and 10659 accepted.
+[1 : mcmc] Progress @ 2026-12-15 00:09:34 : 11635 steps taken, and 10293 accepted.
+[1 : mcmc] Learn + convergence test @ 10400 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.320 = avg([0.3239, 0.3156])
+[0 : mcmc]  - Convergence of means: R-1 = 0.022122 after 21163 accepted steps = sum([10763, 10400])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[0 : mcmc] Learn + convergence test @ 10800 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[1 : mcmc] Learn + convergence test @ 10600 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.321 = avg([0.3249, 0.3167])
+[0 : mcmc]  - Convergence of means: R-1 = 0.022159 after 21577 accepted steps = sum([10977, 10600])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[0 : mcmc] Learn + convergence test @ 11000 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[1 : mcmc] Learn + convergence test @ 10800 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.320 = avg([0.3239, 0.3160])
+[0 : mcmc]  - Convergence of means: R-1 = 0.022348 after 21968 accepted steps = sum([11168, 10800])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[0 : mcmc] Learn + convergence test @ 11200 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[1 : mcmc] Progress @ 2026-12-15 00:10:34 : 13573 steps taken, and 10915 accepted.
+[0 : mcmc] Progress @ 2026-12-15 00:10:34 : 13623 steps taken, and 11288 accepted.
+[1 : mcmc] Learn + convergence test @ 11000 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.320 = avg([0.3232, 0.3173])
+[0 : mcmc]  - Convergence of means: R-1 = 0.020549 after 22366 accepted steps = sum([11366, 11000])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[0 : mcmc] Learn + convergence test @ 11400 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[1 : mcmc] Learn + convergence test @ 11200 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.319 = avg([0.3216, 0.3172])
+[0 : mcmc]  - Convergence of means: R-1 = 0.016362 after 22752 accepted steps = sum([11552, 11200])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[0 : mcmc] Learn + convergence test @ 11600 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[1 : mcmc] Learn + convergence test @ 11400 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.319 = avg([0.3209, 0.3179])
+[0 : mcmc]  - Convergence of means: R-1 = 0.018814 after 23141 accepted steps = sum([11741, 11400])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[0 : mcmc] Learn + convergence test @ 11800 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[1 : mcmc] Progress @ 2026-12-15 00:11:34 : 15512 steps taken, and 11542 accepted.
+[0 : mcmc] Progress @ 2026-12-15 00:11:34 : 15551 steps taken, and 11879 accepted.
+[1 : mcmc] Learn + convergence test @ 11600 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.320 = avg([0.3210, 0.3185])
+[0 : mcmc]  - Convergence of means: R-1 = 0.015651 after 23529 accepted steps = sum([11929, 11600])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[0 : mcmc] Learn + convergence test @ 12000 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[1 : mcmc] Learn + convergence test @ 11800 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.320 = avg([0.3215, 0.3187])
+[0 : mcmc]  - Convergence of means: R-1 = 0.019779 after 23943 accepted steps = sum([12143, 11800])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[0 : mcmc] Learn + convergence test @ 12200 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[1 : mcmc] Learn + convergence test @ 12000 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.320 = avg([0.3217, 0.3183])
+[0 : mcmc]  - Convergence of means: R-1 = 0.017106 after 24355 accepted steps = sum([12355, 12000])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[0 : mcmc] Learn + convergence test @ 12400 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] Progress @ 2026-12-15 00:12:34 : 17538 steps taken, and 12549 accepted.
+[1 : mcmc] Progress @ 2026-12-15 00:12:34 : 17466 steps taken, and 12161 accepted.
+[1 : mcmc] Learn + convergence test @ 12200 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] Learn + convergence test @ 12600 samples accepted.
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.320 = avg([0.3226, 0.3183])
+[0 : mcmc]  - Convergence of means: R-1 = 0.020082 after 24801 accepted steps = sum([12601, 12200])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[0 : mcmc] Learn + convergence test @ 12800 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[1 : mcmc] Learn + convergence test @ 12400 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.320 = avg([0.3225, 0.3177])
+[0 : mcmc]  - Convergence of means: R-1 = 0.019225 after 25206 accepted steps = sum([12806, 12400])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[0 : mcmc] Learn + convergence test @ 13000 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[1 : mcmc] Learn + convergence test @ 12600 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.320 = avg([0.3224, 0.3177])
+[0 : mcmc]  - Convergence of means: R-1 = 0.015461 after 25612 accepted steps = sum([13012, 12600])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[0 : mcmc] Progress @ 2026-12-15 00:13:35 : 19556 steps taken, and 13186 accepted.
+[1 : mcmc] Progress @ 2026-12-15 00:13:35 : 19500 steps taken, and 12751 accepted.
+[0 : mcmc] Learn + convergence test @ 13200 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[1 : mcmc] Learn + convergence test @ 12800 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.319 = avg([0.3229, 0.3154])
+[0 : mcmc]  - Convergence of means: R-1 = 0.017985 after 26042 accepted steps = sum([13242, 12800])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[0 : mcmc] Learn + convergence test @ 13400 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[1 : mcmc] Learn + convergence test @ 13000 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.319 = avg([0.3219, 0.3165])
+[0 : mcmc]  - Convergence of means: R-1 = 0.015614 after 26417 accepted steps = sum([13417, 13000])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[0 : mcmc] Learn + convergence test @ 13600 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[1 : mcmc] Learn + convergence test @ 13200 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.318 = avg([0.3213, 0.3156])
+[0 : mcmc]  - Convergence of means: R-1 = 0.014776 after 26838 accepted steps = sum([13638, 13200])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[1 : mcmc] Learn + convergence test @ 13400 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] Learn + convergence test @ 13800 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.314 = avg([0.3117, 0.3155])
+[0 : mcmc]  - Convergence of means: R-1 = 0.006559 after 27310 accepted steps = sum([13800, 13510])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[0 : mcmc] Progress @ 2026-12-15 00:14:35 : 22433 steps taken, and 13875 accepted.
+[1 : mcmc] Progress @ 2026-12-15 00:14:35 : 22103 steps taken, and 13571 accepted.
+[1 : mcmc] Learn + convergence test @ 13600 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] Learn + convergence test @ 14000 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.313 = avg([0.3115, 0.3143])
+[0 : mcmc]  - Convergence of means: R-1 = 0.006303 after 27712 accepted steps = sum([14000, 13712])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[1 : mcmc] Learn + convergence test @ 13800 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] Learn + convergence test @ 14200 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.312 = avg([0.3102, 0.3136])
+[0 : mcmc]  - Convergence of means: R-1 = 0.006569 after 28132 accepted steps = sum([14200, 13932])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[1 : mcmc] Learn + convergence test @ 14000 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] Learn + convergence test @ 14400 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.310 = avg([0.3088, 0.3111])
+[0 : mcmc]  - Convergence of means: R-1 = 0.007870 after 28525 accepted steps = sum([14400, 14125])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[1 : mcmc] Learn + convergence test @ 14200 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] Learn + convergence test @ 14600 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.310 = avg([0.3083, 0.3112])
+[0 : mcmc]  - Convergence of means: R-1 = 0.008643 after 28932 accepted steps = sum([14600, 14332])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[0 : mcmc] Progress @ 2026-12-15 00:15:35 : 24951 steps taken, and 14609 accepted.
+[1 : mcmc] Progress @ 2026-12-15 00:15:35 : 24829 steps taken, and 14338 accepted.
+[1 : mcmc] Learn + convergence test @ 14400 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] Learn + convergence test @ 14800 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.308 = avg([0.3068, 0.3096])
+[0 : mcmc]  - Convergence of means: R-1 = 0.009114 after 29345 accepted steps = sum([14800, 14545])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[1 : mcmc] Learn + convergence test @ 14600 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] Learn + convergence test @ 15000 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.308 = avg([0.3065, 0.3093])
+[0 : mcmc]  - Convergence of means: R-1 = 0.007845 after 29755 accepted steps = sum([15000, 14755])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[1 : mcmc] Learn + convergence test @ 14800 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] Learn + convergence test @ 15200 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.308 = avg([0.3070, 0.3084])
+[0 : mcmc]  - Convergence of means: R-1 = 0.009021 after 30155 accepted steps = sum([15200, 14955])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[1 : mcmc] Learn + convergence test @ 15000 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[1 : mcmc] Progress @ 2026-12-15 00:16:35 : 27657 steps taken, and 15141 accepted.
+[0 : mcmc] Progress @ 2026-12-15 00:16:35 : 27548 steps taken, and 15386 accepted.
+[0 : mcmc] Learn + convergence test @ 15400 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.307 = avg([0.3074, 0.3074])
+[0 : mcmc]  - Convergence of means: R-1 = 0.008067 after 30555 accepted steps = sum([15400, 15155])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[1 : mcmc] Learn + convergence test @ 15200 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] Learn + convergence test @ 15600 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.307 = avg([0.3073, 0.3076])
+[0 : mcmc]  - Convergence of means: R-1 = 0.008941 after 30984 accepted steps = sum([15600, 15384])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[1 : mcmc] Learn + convergence test @ 15400 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] Learn + convergence test @ 15800 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[1 : mcmc] Learn + convergence test @ 15600 samples accepted.
+[0 : mcmc]  - Acceptance rate: 0.306 = avg([0.3068, 0.3058])
+[0 : mcmc]  - Convergence of means: R-1 = 0.008456 after 31400 accepted steps = sum([15800, 15600])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[0 : mcmc] Learn + convergence test @ 16000 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[1 : mcmc] Learn + convergence test @ 15800 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.305 = avg([0.3061, 0.3048])
+[0 : mcmc]  - Convergence of means: R-1 = 0.009319 after 31812 accepted steps = sum([16012, 15800])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[1 : mcmc] Progress @ 2026-12-15 00:17:35 : 30526 steps taken, and 15921 accepted.
+[0 : mcmc] Progress @ 2026-12-15 00:17:35 : 30050 steps taken, and 16116 accepted.
+[1 : mcmc] Learn + convergence test @ 16000 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] Learn + convergence test @ 16200 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.304 = avg([0.3052, 0.3035])
+[0 : mcmc]  - Convergence of means: R-1 = 0.009104 after 32214 accepted steps = sum([16200, 16014])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[1 : mcmc] Learn + convergence test @ 16200 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] Learn + convergence test @ 16400 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.304 = avg([0.3051, 0.3026])
+[0 : mcmc]  - Convergence of means: R-1 = 0.007363 after 32637 accepted steps = sum([16400, 16237])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[1 : mcmc] Learn + convergence test @ 16400 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] Learn + convergence test @ 16600 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.303 = avg([0.3036, 0.3024])
+[0 : mcmc]  - Convergence of means: R-1 = 0.007176 after 33105 accepted steps = sum([16600, 16505])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[1 : mcmc] Learn + convergence test @ 16600 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] Learn + convergence test @ 16800 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.302 = avg([0.3026, 0.3009])
+[0 : mcmc]  - Convergence of means: R-1 = 0.007059 after 33551 accepted steps = sum([16800, 16751])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[1 : mcmc] Progress @ 2026-12-15 00:18:35 : 33406 steps taken, and 16758 accepted.
+[0 : mcmc] Progress @ 2026-12-15 00:18:35 : 32554 steps taken, and 16809 accepted.
+[1 : mcmc] Learn + convergence test @ 16800 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] Learn + convergence test @ 17000 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.301 = avg([0.3022, 0.3001])
+[0 : mcmc]  - Convergence of means: R-1 = 0.007034 after 33971 accepted steps = sum([17000, 16971])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[1 : mcmc] Learn + convergence test @ 17000 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] Learn + convergence test @ 17200 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.301 = avg([0.3024, 0.2997])
+[0 : mcmc]  - Convergence of means: R-1 = 0.007974 after 34372 accepted steps = sum([17200, 17172])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[1 : mcmc] Learn + convergence test @ 17200 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[1 : mcmc] Learn + convergence test @ 17400 samples accepted.
+[0 : mcmc] Learn + convergence test @ 17400 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.300 = avg([0.3009, 0.2999])
+[0 : mcmc]  - Convergence of means: R-1 = 0.008407 after 34816 accepted steps = sum([17400, 17416])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[1 : mcmc] Progress @ 2026-12-15 00:19:35 : 36212 steps taken, and 17582 accepted.
+[0 : mcmc] Progress @ 2026-12-15 00:19:35 : 35216 steps taken, and 17571 accepted.
+[1 : mcmc] Learn + convergence test @ 17600 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] Learn + convergence test @ 17600 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.300 = avg([0.3004, 0.2993])
+[0 : mcmc]  - Convergence of means: R-1 = 0.008260 after 35216 accepted steps = sum([17600, 17616])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[1 : mcmc] Learn + convergence test @ 17800 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] Learn + convergence test @ 17800 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.299 = avg([0.2999, 0.2988])
+[0 : mcmc]  - Convergence of means: R-1 = 0.010087 after 35638 accepted steps = sum([17800, 17838])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[1 : mcmc] Learn + convergence test @ 18000 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] Learn + convergence test @ 18000 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.299 = avg([0.2988, 0.2983])
+[0 : mcmc]  - Convergence of means: R-1 = 0.010754 after 36073 accepted steps = sum([18000, 18073])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[1 : mcmc] Learn + convergence test @ 18200 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] Learn + convergence test @ 18200 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.298 = avg([0.2976, 0.2977])
+[0 : mcmc]  - Convergence of means: R-1 = 0.009763 after 36507 accepted steps = sum([18200, 18307])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[1 : mcmc] Learn + convergence test @ 18400 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[1 : mcmc] Progress @ 2026-12-15 00:20:35 : 38982 steps taken, and 18428 accepted.
+[0 : mcmc] Progress @ 2026-12-15 00:20:35 : 37793 steps taken, and 18317 accepted.
+[0 : mcmc] Learn + convergence test @ 18400 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.298 = avg([0.2973, 0.2978])
+[0 : mcmc]  - Convergence of means: R-1 = 0.010384 after 36933 accepted steps = sum([18400, 18533])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[1 : mcmc] Learn + convergence test @ 18600 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] Learn + convergence test @ 18600 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.297 = avg([0.2968, 0.2972])
+[0 : mcmc]  - Convergence of means: R-1 = 0.008650 after 37350 accepted steps = sum([18600, 18750])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[1 : mcmc] Learn + convergence test @ 18800 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] Learn + convergence test @ 18800 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.297 = avg([0.2962, 0.2969])
+[0 : mcmc]  - Convergence of means: R-1 = 0.008941 after 37761 accepted steps = sum([18800, 18961])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[1 : mcmc] Learn + convergence test @ 19000 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] Learn + convergence test @ 19000 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.296 = avg([0.2962, 0.2960])
+[0 : mcmc]  - Convergence of means: R-1 = 0.008475 after 38167 accepted steps = sum([19000, 19167])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[1 : mcmc] Learn + convergence test @ 19200 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[1 : mcmc] Progress @ 2026-12-15 00:21:35 : 41828 steps taken, and 19264 accepted.
+[0 : mcmc] Progress @ 2026-12-15 00:21:35 : 40426 steps taken, and 19082 accepted.
+[0 : mcmc] Learn + convergence test @ 19200 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.296 = avg([0.2959, 0.2960])
+[0 : mcmc]  - Convergence of means: R-1 = 0.005659 after 38590 accepted steps = sum([19200, 19390])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[1 : mcmc] Learn + convergence test @ 19400 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[1 : mcmc] Learn + convergence test @ 19600 samples accepted.
+[0 : mcmc] Learn + convergence test @ 19400 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.296 = avg([0.2960, 0.2958])
+[0 : mcmc]  - Convergence of means: R-1 = 0.005454 after 39028 accepted steps = sum([19400, 19628])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[1 : mcmc] Learn + convergence test @ 19800 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] Learn + convergence test @ 19600 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.295 = avg([0.2951, 0.2944])
+[0 : mcmc]  - Convergence of means: R-1 = 0.005618 after 39420 accepted steps = sum([19600, 19820])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[1 : mcmc] Learn + convergence test @ 20000 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] Learn + convergence test @ 19800 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.294 = avg([0.2942, 0.2936])
+[0 : mcmc]  - Convergence of means: R-1 = 0.005704 after 39833 accepted steps = sum([19800, 20033])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[1 : mcmc] Progress @ 2026-12-15 00:22:35 : 44871 steps taken, and 20094 accepted.
+[0 : mcmc] Progress @ 2026-12-15 00:22:35 : 43028 steps taken, and 19837 accepted.
+[1 : mcmc] Learn + convergence test @ 20200 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] Learn + convergence test @ 20000 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.293 = avg([0.2933, 0.2935])
+[0 : mcmc]  - Convergence of means: R-1 = 0.007110 after 40264 accepted steps = sum([20000, 20264])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[1 : mcmc] Learn + convergence test @ 20400 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] Learn + convergence test @ 20200 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.294 = avg([0.2934, 0.2946])
+[0 : mcmc]  - Convergence of means: R-1 = 0.012542 after 40667 accepted steps = sum([20200, 20467])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[1 : mcmc] Learn + convergence test @ 20600 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] Learn + convergence test @ 20400 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.294 = avg([0.2923, 0.2948])
+[0 : mcmc]  - Convergence of means: R-1 = 0.011443 after 41122 accepted steps = sum([20400, 20722])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[1 : mcmc] Learn + convergence test @ 20800 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[1 : mcmc] Progress @ 2026-12-15 00:23:35 : 47619 steps taken, and 20912 accepted.
+[0 : mcmc] Progress @ 2026-12-15 00:23:35 : 45647 steps taken, and 20586 accepted.
+[0 : mcmc] Learn + convergence test @ 20600 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.294 = avg([0.2925, 0.2948])
+[0 : mcmc]  - Convergence of means: R-1 = 0.012631 after 41526 accepted steps = sum([20600, 20926])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[1 : mcmc] Learn + convergence test @ 21000 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] Learn + convergence test @ 20800 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.293 = avg([0.2926, 0.2944])
+[0 : mcmc]  - Convergence of means: R-1 = 0.011951 after 41940 accepted steps = sum([20800, 21140])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[1 : mcmc] Learn + convergence test @ 21200 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] Learn + convergence test @ 21000 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.293 = avg([0.2920, 0.2939])
+[0 : mcmc]  - Convergence of means: R-1 = 0.010301 after 42365 accepted steps = sum([21000, 21365])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[1 : mcmc] Learn + convergence test @ 21400 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] Learn + convergence test @ 21200 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.293 = avg([0.2923, 0.2938])
+[0 : mcmc]  - Convergence of means: R-1 = 0.010524 after 42762 accepted steps = sum([21200, 21562])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[1 : mcmc] Learn + convergence test @ 21600 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[1 : mcmc] Progress @ 2026-12-15 00:24:35 : 50211 steps taken, and 21677 accepted.
+[0 : mcmc] Progress @ 2026-12-15 00:24:35 : 48060 steps taken, and 21289 accepted.
+[1 : mcmc] Learn + convergence test @ 21800 samples accepted.
+[0 : mcmc] Learn + convergence test @ 21400 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.293 = avg([0.2912, 0.2938])
+[0 : mcmc]  - Convergence of means: R-1 = 0.011212 after 43213 accepted steps = sum([21400, 21813])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[1 : mcmc] Learn + convergence test @ 22000 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] Learn + convergence test @ 21600 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.292 = avg([0.2911, 0.2934])
+[0 : mcmc]  - Convergence of means: R-1 = 0.011030 after 43628 accepted steps = sum([21600, 22028])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[1 : mcmc] Learn + convergence test @ 22200 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] Learn + convergence test @ 21800 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.292 = avg([0.2911, 0.2934])
+[0 : mcmc]  - Convergence of means: R-1 = 0.010613 after 44033 accepted steps = sum([21800, 22233])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[1 : mcmc] Learn + convergence test @ 22400 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] Learn + convergence test @ 22000 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.292 = avg([0.2908, 0.2934])
+[0 : mcmc]  - Convergence of means: R-1 = 0.009768 after 44450 accepted steps = sum([22000, 22450])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[1 : mcmc] Progress @ 2026-12-15 00:25:35 : 52836 steps taken, and 22461 accepted.
+[0 : mcmc] Progress @ 2026-12-15 00:25:35 : 50510 steps taken, and 22012 accepted.
+[1 : mcmc] Learn + convergence test @ 22600 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] Learn + convergence test @ 22200 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.292 = avg([0.2908, 0.2928])
+[0 : mcmc]  - Convergence of means: R-1 = 0.009552 after 44857 accepted steps = sum([22200, 22657])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[1 : mcmc] Learn + convergence test @ 22800 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] Learn + convergence test @ 22400 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.292 = avg([0.2912, 0.2926])
+[0 : mcmc]  - Convergence of means: R-1 = 0.008525 after 45255 accepted steps = sum([22400, 22855])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[1 : mcmc] Learn + convergence test @ 23000 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] Learn + convergence test @ 22600 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.292 = avg([0.2912, 0.2924])
+[0 : mcmc]  - Convergence of means: R-1 = 0.008931 after 45649 accepted steps = sum([22600, 23049])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[1 : mcmc] Learn + convergence test @ 23200 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] Learn + convergence test @ 22800 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.292 = avg([0.2905, 0.2929])
+[0 : mcmc]  - Convergence of means: R-1 = 0.007565 after 46084 accepted steps = sum([22800, 23284])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[1 : mcmc] Learn + convergence test @ 23400 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] Learn + convergence test @ 23000 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.292 = avg([0.2905, 0.2933])
+[0 : mcmc]  - Convergence of means: R-1 = 0.007903 after 46517 accepted steps = sum([23000, 23517])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[1 : mcmc] Progress @ 2026-12-15 00:26:35 : 56505 steps taken, and 23590 accepted.
+[0 : mcmc] Progress @ 2026-12-15 00:26:35 : 54168 steps taken, and 23073 accepted.
+[1 : mcmc] Learn + convergence test @ 23600 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] Learn + convergence test @ 23200 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.292 = avg([0.2907, 0.2934])
+[0 : mcmc]  - Convergence of means: R-1 = 0.008387 after 46921 accepted steps = sum([23200, 23721])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[1 : mcmc] Learn + convergence test @ 23800 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] Learn + convergence test @ 23400 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.292 = avg([0.2908, 0.2926])
+[0 : mcmc]  - Convergence of means: R-1 = 0.007933 after 47292 accepted steps = sum([23400, 23892])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[1 : mcmc] Learn + convergence test @ 24000 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] Learn + convergence test @ 23600 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.292 = avg([0.2912, 0.2920])
+[0 : mcmc]  - Convergence of means: R-1 = 0.006466 after 47683 accepted steps = sum([23600, 24083])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[1 : mcmc] Learn + convergence test @ 24200 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] Learn + convergence test @ 23800 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.292 = avg([0.2906, 0.2929])
+[0 : mcmc]  - Convergence of means: R-1 = 0.006281 after 48130 accepted steps = sum([23800, 24330])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[1 : mcmc] Learn + convergence test @ 24400 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] Learn + convergence test @ 24000 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.292 = avg([0.2907, 0.2926])
+[0 : mcmc]  - Convergence of means: R-1 = 0.006360 after 48524 accepted steps = sum([24000, 24524])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[1 : mcmc] Learn + convergence test @ 24600 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] Learn + convergence test @ 24200 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.291 = avg([0.2906, 0.2920])
+[0 : mcmc]  - Convergence of means: R-1 = 0.006148 after 48887 accepted steps = sum([24200, 24687])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[1 : mcmc] Progress @ 2026-12-15 00:27:35 : 60490 steps taken, and 24736 accepted.
+[0 : mcmc] Progress @ 2026-12-15 00:27:35 : 58072 steps taken, and 24254 accepted.
+[1 : mcmc] Learn + convergence test @ 24800 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] Learn + convergence test @ 24400 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.291 = avg([0.2904, 0.2918])
+[0 : mcmc]  - Convergence of means: R-1 = 0.006314 after 49260 accepted steps = sum([24400, 24860])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[1 : mcmc] Learn + convergence test @ 25000 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] Learn + convergence test @ 24600 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.291 = avg([0.2903, 0.2919])
+[0 : mcmc]  - Convergence of means: R-1 = 0.006113 after 49674 accepted steps = sum([24600, 25074])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[1 : mcmc] Learn + convergence test @ 25200 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] Learn + convergence test @ 24800 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.291 = avg([0.2895, 0.2923])
+[0 : mcmc]  - Convergence of means: R-1 = 0.006891 after 50086 accepted steps = sum([24800, 25286])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[1 : mcmc] Learn + convergence test @ 25400 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] Learn + convergence test @ 25000 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.291 = avg([0.2892, 0.2922])
+[0 : mcmc]  - Convergence of means: R-1 = 0.006765 after 50477 accepted steps = sum([25000, 25477])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[1 : mcmc] Learn + convergence test @ 25600 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] Learn + convergence test @ 25200 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.291 = avg([0.2892, 0.2920])
+[0 : mcmc]  - Convergence of means: R-1 = 0.006776 after 50869 accepted steps = sum([25200, 25669])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[1 : mcmc] Learn + convergence test @ 25800 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] Learn + convergence test @ 25400 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.290 = avg([0.2897, 0.2913])
+[0 : mcmc]  - Convergence of means: R-1 = 0.005407 after 51225 accepted steps = sum([25400, 25825])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[1 : mcmc] Progress @ 2026-12-15 00:28:35 : 64463 steps taken, and 25872 accepted.
+[0 : mcmc] Progress @ 2026-12-15 00:28:35 : 62028 steps taken, and 25445 accepted.
+[1 : mcmc] Learn + convergence test @ 26000 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] Learn + convergence test @ 25600 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.290 = avg([0.2895, 0.2913])
+[0 : mcmc]  - Convergence of means: R-1 = 0.005006 after 51651 accepted steps = sum([25600, 26051])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[1 : mcmc] Learn + convergence test @ 26200 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] Learn + convergence test @ 25800 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.290 = avg([0.2892, 0.2911])
+[0 : mcmc]  - Convergence of means: R-1 = 0.004621 after 52054 accepted steps = sum([25800, 26254])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[1 : mcmc] Learn + convergence test @ 26400 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] Learn + convergence test @ 26000 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.290 = avg([0.2894, 0.2905])
+[0 : mcmc]  - Convergence of means: R-1 = 0.005097 after 52419 accepted steps = sum([26000, 26419])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[0 : mcmc] Learn + convergence test @ 26200 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[1 : mcmc] Learn + convergence test @ 26600 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.288 = avg([0.2894, 0.2874])
+[0 : mcmc]  - Convergence of means: R-1 = 0.000552 after 52867 accepted steps = sum([26267, 26600])
+[0 : mcmc]  - Updated covariance matrix of proposal pdf.
+[0 : mcmc] Learn + convergence test @ 26400 samples accepted.
+[0 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[1 : mcmc] Learn + convergence test @ 26800 samples accepted.
+[1 : mcmc] Ready to check convergence and learn a new proposal covmat (waiting for the rest...)
+[0 : mcmc] All chains are ready to check convergence and learn a new proposal covmat
+[0 : mcmc]  - Acceptance rate: 0.287 = avg([0.2886, 0.2859])
+[0 : mcmc]  - Convergence of means: R-1 = 0.001729 after 53290 accepted steps = sum([26490, 26800])
+[0 : mcmc]  - Convergence of bounds: R-1 = 0.030147 after 53290 accepted steps = sum([26490, 26800])
+[0 : mcmc] The run has converged!
+[0 : mcmc] Sampling complete after 53290 accepted steps.
